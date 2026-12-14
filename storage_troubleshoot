@@ -1,3 +1,6 @@
+// When we using AWS linux to install jenkins --> To make Executers come to online
+
+
 sudo systemctl status jenkins
 sudo mkdir -p /var/tmp_disk
 sudo chmod 1777 /var/tmp_disk
